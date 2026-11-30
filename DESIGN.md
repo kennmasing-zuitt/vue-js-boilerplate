@@ -3,202 +3,202 @@ version: alpha
 name: Amplified Hollow
 description: A dark-stage event booking identity. One red light, giant hollow display type, whisper-quiet labels, and nothing on screen that has not earned its place.
 colors:
-  primary: "#E21638"
-  primary-hover: "#C40F2E"
-  signal: "#FF3355"
-  ink: "#141212"
-  stage: "#1C1918"
-  haze: "#2A2423"
-  bone: "#ECE6DC"
-  white: "#FFFFFF"
-  ash: "#968E86"
-  rule: "#3A3431"
-  ember: "#78081A"
-  success: "#7FD1A0"
+    primary: "#E21638"
+    primary-hover: "#C40F2E"
+    signal: "#FF3355"
+    ink: "#141212"
+    stage: "#1C1918"
+    haze: "#2A2423"
+    bone: "#ECE6DC"
+    white: "#FFFFFF"
+    ash: "#968E86"
+    rule: "#3A3431"
+    ember: "#78081A"
+    success: "#7FD1A0"
 typography:
-  display-xl:
-    fontFamily: Big Shoulders Display
-    fontSize: 10rem
-    fontWeight: 800
-    lineHeight: 0.85
-    letterSpacing: "-0.01em"
-  display-lg:
-    fontFamily: Big Shoulders Display
-    fontSize: 6rem
-    fontWeight: 800
-    lineHeight: 0.88
-    letterSpacing: "-0.01em"
-  headline:
-    fontFamily: Big Shoulders Display
-    fontSize: 3rem
-    fontWeight: 800
-    lineHeight: 0.95
-  stat:
-    fontFamily: Big Shoulders Display
-    fontSize: 2.5rem
-    fontWeight: 800
-    lineHeight: 1
-  title-md:
-    fontFamily: Instrument Sans
-    fontSize: 1.5rem
-    fontWeight: 500
-    lineHeight: 1.25
-  body-md:
-    fontFamily: Instrument Sans
-    fontSize: 1rem
-    fontWeight: 400
-    lineHeight: 1.6
-  body-sm:
-    fontFamily: Instrument Sans
-    fontSize: 0.875rem
-    fontWeight: 400
-    lineHeight: 1.5
-  label:
-    fontFamily: Jura
-    fontSize: 0.75rem
-    fontWeight: 500
-    lineHeight: 1.2
-    letterSpacing: "0.32em"
-  label-lg:
-    fontFamily: Jura
-    fontSize: 1rem
-    fontWeight: 500
-    lineHeight: 1.2
-    letterSpacing: "0.28em"
-  data:
-    fontFamily: DM Mono
-    fontSize: 0.8125rem
-    fontWeight: 400
-    lineHeight: 1.4
-    letterSpacing: "0.08em"
-  button:
-    fontFamily: Jura
-    fontSize: 0.8125rem
-    fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "0.24em"
+    display-xl:
+        fontFamily: Big Shoulders Display
+        fontSize: 10rem
+        fontWeight: 800
+        lineHeight: 0.85
+        letterSpacing: "-0.01em"
+    display-lg:
+        fontFamily: Big Shoulders Display
+        fontSize: 6rem
+        fontWeight: 800
+        lineHeight: 0.88
+        letterSpacing: "-0.01em"
+    headline:
+        fontFamily: Big Shoulders Display
+        fontSize: 3rem
+        fontWeight: 800
+        lineHeight: 0.95
+    stat:
+        fontFamily: Big Shoulders Display
+        fontSize: 2.5rem
+        fontWeight: 800
+        lineHeight: 1
+    title-md:
+        fontFamily: Instrument Sans
+        fontSize: 1.5rem
+        fontWeight: 500
+        lineHeight: 1.25
+    body-md:
+        fontFamily: Instrument Sans
+        fontSize: 1rem
+        fontWeight: 400
+        lineHeight: 1.6
+    body-sm:
+        fontFamily: Instrument Sans
+        fontSize: 0.875rem
+        fontWeight: 400
+        lineHeight: 1.5
+    label:
+        fontFamily: Jura
+        fontSize: 0.75rem
+        fontWeight: 500
+        lineHeight: 1.2
+        letterSpacing: "0.32em"
+    label-lg:
+        fontFamily: Jura
+        fontSize: 1rem
+        fontWeight: 500
+        lineHeight: 1.2
+        letterSpacing: "0.28em"
+    data:
+        fontFamily: DM Mono
+        fontSize: 0.8125rem
+        fontWeight: 400
+        lineHeight: 1.4
+        letterSpacing: "0.08em"
+    button:
+        fontFamily: Jura
+        fontSize: 0.8125rem
+        fontWeight: 700
+        lineHeight: 1
+        letterSpacing: "0.24em"
 rounded:
-  none: 0px
-  hair: 2px
+    none: 0px
+    hair: 2px
 spacing:
-  xs: 4px
-  sm: 8px
-  md: 16px
-  lg: 32px
-  xl: 64px
-  2xl: 128px
-  3xl: 192px
-  gutter: 24px
-  margin: 64px
-  hairline: 1px
+    xs: 4px
+    sm: 8px
+    md: 16px
+    lg: 32px
+    xl: 64px
+    2xl: 128px
+    3xl: 192px
+    gutter: 24px
+    margin: 64px
+    hairline: 1px
 components:
-  page:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.bone}"
-    typography: "{typography.body-md}"
-  nav-bar:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.bone}"
-    typography: "{typography.button}"
-    height: 72px
-    padding: 0 64px
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.white}"
-    typography: "{typography.button}"
-    rounded: "{rounded.none}"
-    padding: 18px 32px
-    height: 56px
-  button-primary-hover:
-    backgroundColor: "{colors.primary-hover}"
-    textColor: "{colors.white}"
-  button-primary-disabled:
-    backgroundColor: "{colors.haze}"
-    textColor: "{colors.ash}"
-  button-ghost:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.bone}"
-    typography: "{typography.headline}"
-    padding: 0px
-  button-ghost-hover:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.signal}"
-  chip:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.white}"
-    typography: "{typography.button}"
-    rounded: "{rounded.none}"
-    padding: 6px 10px
-  chip-sold-out:
-    backgroundColor: "{colors.rule}"
-    textColor: "{colors.bone}"
-    typography: "{typography.button}"
-    rounded: "{rounded.none}"
-    padding: 6px 10px
-  hero-light:
-    backgroundColor: "{colors.ember}"
-    textColor: "{colors.white}"
-    typography: "{typography.display-xl}"
-  event-card:
-    backgroundColor: "{colors.stage}"
-    textColor: "{colors.bone}"
-    typography: "{typography.title-md}"
-    rounded: "{rounded.none}"
-    padding: 0px
-  event-card-hover:
-    backgroundColor: "{colors.haze}"
-    textColor: "{colors.white}"
-  event-meta:
-    backgroundColor: "{colors.stage}"
-    textColor: "{colors.ash}"
-    typography: "{typography.data}"
-  section-label:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.ash}"
-    typography: "{typography.label-lg}"
-  stat-block:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.white}"
-    typography: "{typography.stat}"
-  signal-text:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.signal}"
-    typography: "{typography.label}"
-  input:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.bone}"
-    typography: "{typography.data}"
-    rounded: "{rounded.none}"
-    padding: 14px 16px
-    height: 48px
-  input-focus:
-    backgroundColor: "{colors.stage}"
-    textColor: "{colors.white}"
-  seat-available:
-    backgroundColor: "{colors.haze}"
-    textColor: "{colors.bone}"
-    size: 28px
-    rounded: "{rounded.hair}"
-  seat-selected:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.white}"
-    size: 28px
-    rounded: "{rounded.hair}"
-  ticket-summary:
-    backgroundColor: "{colors.stage}"
-    textColor: "{colors.bone}"
-    typography: "{typography.data}"
-    rounded: "{rounded.none}"
-    padding: 32px
-  status-confirmed:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.success}"
-    typography: "{typography.label}"
-  footer:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.ash}"
-    typography: "{typography.label}"
-    padding: 128px 64px 64px
+    page:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.bone}"
+        typography: "{typography.body-md}"
+    nav-bar:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.bone}"
+        typography: "{typography.button}"
+        height: 72px
+        padding: 0 64px
+    button-primary:
+        backgroundColor: "{colors.primary}"
+        textColor: "{colors.white}"
+        typography: "{typography.button}"
+        rounded: "{rounded.none}"
+        padding: 18px 32px
+        height: 56px
+    button-primary-hover:
+        backgroundColor: "{colors.primary-hover}"
+        textColor: "{colors.white}"
+    button-primary-disabled:
+        backgroundColor: "{colors.haze}"
+        textColor: "{colors.ash}"
+    button-ghost:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.bone}"
+        typography: "{typography.headline}"
+        padding: 0px
+    button-ghost-hover:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.signal}"
+    chip:
+        backgroundColor: "{colors.primary}"
+        textColor: "{colors.white}"
+        typography: "{typography.button}"
+        rounded: "{rounded.none}"
+        padding: 6px 10px
+    chip-sold-out:
+        backgroundColor: "{colors.rule}"
+        textColor: "{colors.bone}"
+        typography: "{typography.button}"
+        rounded: "{rounded.none}"
+        padding: 6px 10px
+    hero-light:
+        backgroundColor: "{colors.ember}"
+        textColor: "{colors.white}"
+        typography: "{typography.display-xl}"
+    event-card:
+        backgroundColor: "{colors.stage}"
+        textColor: "{colors.bone}"
+        typography: "{typography.title-md}"
+        rounded: "{rounded.none}"
+        padding: 0px
+    event-card-hover:
+        backgroundColor: "{colors.haze}"
+        textColor: "{colors.white}"
+    event-meta:
+        backgroundColor: "{colors.stage}"
+        textColor: "{colors.ash}"
+        typography: "{typography.data}"
+    section-label:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.ash}"
+        typography: "{typography.label-lg}"
+    stat-block:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.white}"
+        typography: "{typography.stat}"
+    signal-text:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.signal}"
+        typography: "{typography.label}"
+    input:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.bone}"
+        typography: "{typography.data}"
+        rounded: "{rounded.none}"
+        padding: 14px 16px
+        height: 48px
+    input-focus:
+        backgroundColor: "{colors.stage}"
+        textColor: "{colors.white}"
+    seat-available:
+        backgroundColor: "{colors.haze}"
+        textColor: "{colors.bone}"
+        size: 28px
+        rounded: "{rounded.hair}"
+    seat-selected:
+        backgroundColor: "{colors.primary}"
+        textColor: "{colors.white}"
+        size: 28px
+        rounded: "{rounded.hair}"
+    ticket-summary:
+        backgroundColor: "{colors.stage}"
+        textColor: "{colors.bone}"
+        typography: "{typography.data}"
+        rounded: "{rounded.none}"
+        padding: 32px
+    status-confirmed:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.success}"
+        typography: "{typography.label}"
+    footer:
+        backgroundColor: "{colors.ink}"
+        textColor: "{colors.ash}"
+        typography: "{typography.label}"
+        padding: 128px 64px 64px
 ---
 
 ## Overview
