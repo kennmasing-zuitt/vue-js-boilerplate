@@ -205,7 +205,7 @@ components:
 
 **Amplified Hollow** treats every screen as a dark stage just before the band comes on. The loudest element is often only implied: monumental display words drawn as hairline outlines, which the eye fills in. There is one red light. It floods a hero image or marks the single action that matters, and nothing else.
 
-The source is the *Amplified Hollow* canvas: a warm near-black field, a red follow-spot holding 322 hairline observations, a giant hollow **LOUD** crossing out of the light, one bright solid numeral, and tiny wide-spaced labels. For an event booking site that becomes a set of rules:
+The source is the _Amplified Hollow_ canvas: a warm near-black field, a red follow-spot holding 322 hairline observations, a giant hollow **LOUD** crossing out of the light, one bright solid numeral, and tiny wide-spaced labels. For an event booking site that becomes a set of rules:
 
 - **Events are the performers.** Photography and huge type carry the page. Chrome stays dim.
 - **Booking is the red light.** On any screen, red marks the one next step: Book, Select seats, Pay.
@@ -218,7 +218,7 @@ The palette is near-black, bone and one red. There are no gradients between hues
 
 - **Primary (#E21638):** the stage light. Used for primary buttons, the "selected" state, small chips and red-flooded hero imagery. Use it at most once or twice per viewport. White text on it passes AA (4.8:1).
 - **Primary hover (#C40F2E):** the light pulled back a step, for hover/pressed only.
-- **Signal (#FF3355):** red for *text or thin lines on dark ground* (hover links, small "Few left" notes, focus rings). The base red is too dark for small text on ink (3.9:1); signal reaches 5.1:1.
+- **Signal (#FF3355):** red for _text or thin lines on dark ground_ (hover links, small "Few left" notes, focus rings). The base red is too dark for small text on ink (3.9:1); signal reaches 5.1:1.
 - **Ember (#78081A):** the dark edge of the red light. Used for the outer falloff of red-duotone hero photos and as the fallback behind a hero while the image loads.
 - **Ink (#141212):** the stage. The page background is warm, never pure #000.
 - **Stage (#1C1918) / Haze (#2A2423):** raised surfaces (cards, panels, summaries) and their hover. Lift comes from these small value steps, not from shadows.
@@ -291,6 +291,7 @@ Everything is square-edged (`rounded.none`). The only exception is seat cells (`
 ## Do's and Don'ts
 
 **Do**
+
 - Use red only for the one booking action, selected state, chips and the hero light.
 - Make the biggest word on each screen hollow; let one smaller element be the bright solid.
 - Set every date, time, seat and price in DM Mono with tabular numbers.
@@ -298,6 +299,7 @@ Everything is square-edged (`rounded.none`). The only exception is seat cells (`
 - Check every screen at 100% zoom for alignment, consistent 1px hairlines and even gaps. The identity depends on the finish looking expert and deliberate.
 
 **Don't**
+
 - Don't use rounded corners, drop shadows, gradients between hues or pure #000.
 - Don't use the base red (#E21638) for small text on dark; use signal.
 - Don't add a second accent color or color-coded categories; use labels.
