@@ -6,3 +6,5 @@ package-lock.json
 public
 .env*
 *.local
+DESIGN.md
+docs/
