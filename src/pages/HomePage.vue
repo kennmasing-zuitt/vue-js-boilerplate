@@ -9,7 +9,7 @@
 
     function handleClick() {
         counter.increment();
-        notyf.success(`Count is now ${count.value}`)
+        notyf.success(`Count is now ${count.value}`);
     }
 </script>
 
